@@ -1,5 +1,42 @@
 [
   {
+    "id": "zindi-sasol-customer-value-2026",
+    "title": "Sasol Customer Value Recruitment Challenge (Rank 50 of 144)",
+    "description": "I ranked 50th out of 144 (top 50%) in Zindi's Sasol Customer Value Recruitment Challenge, a machine learning prediction challenge on customer transaction data. I led the public leaderboard at one point during the competition.",
+    "issuer": "Zindi",
+    "category": "data-ai-ml",
+    "type": "competition",
+    "dateEarned": "2026-10-18",
+    "expiryDate": null,
+    "credentialId": null,
+    "verifyUrl": null,
+    "file": "certificates/zindi-sasol-customer-value-2026.png",
+    "skills": [
+      "Machine Learning",
+      "Prediction",
+      "Feature Engineering",
+      "Python"
+    ]
+  },
+  {
+    "id": "zindi-road-barbados-handwriting-2026",
+    "title": "R.O.A.D. Barbados Historic Handwriting Challenge (Rank 319 of 619)",
+    "description": "I ranked 319th out of 619 in Zindi's R.O.A.D. Barbados Historic Handwriting Challenge, identifying handwritten words in historic scripts from the archives of Barbados. I joined with five days left.",
+    "issuer": "Zindi",
+    "category": "data-ai-ml",
+    "type": "competition",
+    "dateEarned": "2026-10-04",
+    "expiryDate": null,
+    "credentialId": null,
+    "verifyUrl": null,
+    "file": "certificates/zindi-road-barbados-handwriting-2026.png",
+    "skills": [
+      "Optical Character Recognition",
+      "Natural Language Processing",
+      "Python"
+    ]
+  },
+  {
     "id": "hackerrank-orchestrate-sep-2026",
     "title": "Orchestrate, September 2026 (Rank #719 of 3,062)",
     "description": "I ranked #719 out of 3,062 participants globally in the HackerRank Orchestrate competition. I designed, built and deployed an autonomous AI agent, evaluated across practical execution benchmarks, task orchestration and prompt-driven decision-making workflows.",
